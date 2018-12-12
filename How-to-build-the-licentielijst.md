@@ -19,6 +19,9 @@ After that you can login to the secured part with the follwong username/password
 
 Please add a new user and delete this account after first use!
 
+For content we use data from the SFX resolver ebook and journal lists. Matching of the journal/ebook data with the platform infomration is on platformid.
+
+
 
 
 
