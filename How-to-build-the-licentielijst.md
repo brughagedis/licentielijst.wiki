@@ -13,11 +13,13 @@ https://www.wikihow.com/Create-a-Secure-Login-Script-in-PHP-and-MySQL
 For the login script the database username and password must be filled in in the following script: licentielijstmap/licentielijsten/include/psl-config.php
 
 After that you can login to the secured part with the follwong username/password combination:
-Username: test_gebruiker
-Email: test@bibliotheek.nl
-Password: Wachtwoord01
+* Username: test_gebruiker
+* Email: test@bibliotheek.nl
+* Password: Wachtwoord01
 
 Please add a new user and delete this account after first use!
+
+
 
 
 
