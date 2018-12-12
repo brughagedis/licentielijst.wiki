@@ -4,6 +4,8 @@ Also acquire the Datatables plugin for jQuery together with the Editor-extension
 Unpack the datables plugin to a folder DataTables inside the folder 'licentielijstmap'.
 Unpack the Editor extension to a folder called Editor in the 'licentielijstmap'.
 
+Upload the directory to a root map on your server.
+
 Then execute the readersonline.sql script your MySQL server. This will create a database called "readersonline". This database contains the tables ebookslijst, tijdschriftenlijst, uitgeverplatform with some sample data for a number of ebooks, journals and collectionplatforms.  Alsso there are two tables which are used for the login script: members and login_attemps. The file members contains the credentials of a test_user.
 
 Supply the username and password for your MYSQL database in: licentielijstmap/Editor/lib/config.php
