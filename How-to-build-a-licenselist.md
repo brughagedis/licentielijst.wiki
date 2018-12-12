@@ -6,8 +6,7 @@
 
 4) Unpack the Editor extension to a folder called Editor in the 'licentielijstmap'.
 
-5) Execute the readersonline.sql script your MySQL server. This will create a database called "readersonline". This database contains the following tables:
-
+5) Execute the readersonline.sql script your MySQL server. This will create a database called "readersonline". This database contains the tables ebookslijst, tijdschriftenlijst, uitgeverplatform with some sample data for a number of ebooks, journals and collectionplatforms.  Alsso there are two tables which are used for the login script: members and login_attemps. The file memebers contains the credentials of a test_user.
 
 6) Fill in the username and password for your MYSQL database in: licentielijstmap/Editor/lib/config.php
 
